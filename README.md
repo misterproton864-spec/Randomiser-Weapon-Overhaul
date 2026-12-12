@@ -1,19 +1,18 @@
 # Randomizer Weapon Overhaul
 
-**v1.0.13 — prerelease for tester feedback.** Some live gameplay checks remain open.
+Randomizer Weapon Overhaul reworks four ultimate weapons in **Final Fantasy VII (English Steam 2013)**. It runs through **7th Heaven** and targets compatibility with **Postscriptthree’s Gameplay Tweaks 1.78**.
 
-Randomizer Weapon Overhaul reworks four ultimate weapons for **Final Fantasy VII (English Steam 2013)**. It’s installed through **7th Heaven** and designed for runs using **Postscriptthree’s Randomizer/Tweaks 1.78**.
+## Install v1.1.0
 
-- **Tifa’s Premium Heart** gains damage from active buffs instead of debuffs. Bonuses add together: Reflect, Haste, Barrier, MBarrier, Regen and Resist each add 100% of base damage; Shield and Deathforce each add 300%; Peerless adds 1,000%.
-- **Vincent’s Death Penalty** scales with the enemy’s missing HP instead of Vincent’s kill count. It adds 10% of base damage per 1% of the target’s missing HP, up to **×5**.
-- **Barret’s Missing Score** gains 40% of base damage per distinct Materia colour socketed on the weapon itself, up to **×3** with five colours. Duplicates, armour Materia and Materia AP don’t count.
-- **Aerith’s Princess Guard** gets updated stats and four linked pairs of Materia slots with no growth. Choose the updated stats with the original damage boost, or trade that boost for **75% Magic Defence ignore** on eligible attacks, with an optional **half-MP-cost** mode. Configure Mod offers Off, Stats + MR Ignore (selected by default), Stats + MR Ignore + MP Reduction, and Stats + Default Damage Amp.
+Download the **Standard IRO**, import it into 7th Heaven, disable any older Weapon Overhaul version, and activate the new one. Choose your settings in **Configure Mod**. 7th Heaven displays this release as version **1.15**. [Download v1.1.0](https://github.com/misterproton864-spec/Randomiser-Weapon-Overhaul/releases/tag/v1.1.0)
 
-**Install:** Download `Randomizer_Weapon_Overhaul_1.0.13_Standard.iro` from the release’s **Assets**, import it into 7th Heaven, activate it, and choose the options under **Configure Mod**. Disable any older Weapon Overhaul IRO before testing. Only the Standard IRO is distributed.
+## Weapon options
 
-**What’s verified:** v1.0.13 updates the 7th Heaven descriptions and repository link. Its gameplay plugin is unchanged from v1.0.12. The Knights of the Round casting banner and the earlier Missing Score damage report still need live confirmation on this version. The tester resolved the Auto Sense issue; v1.0.13 does not introduce an Auto Sense fix. Offline checks do not establish live gameplay success.
+- **Missing Score** gains 40% base damage per distinct weapon Materia colour. Four colours give ×2.60 and five give ×2.75. Duplicate colours, armour Materia and AP do not contribute.
+- **Death Penalty** scales with the target’s missing HP up to ×5 by default. The optional Critical Mode uses 200% Attack accuracy and adds 10 percentage points to critical-hit chance, capped at 100%. Critical hits deal ×4 damage and ignore physical Defence. Normal hits use the usual physical damage formula.
+- **Premium Heart** gains additive damage bonuses from selected positive statuses.
+- **Princess Guard** offers Off, Stats + MR Ignore, Stats + MR Ignore + MP Reduction, and Stats + Default Damage Amp. MR Ignore bypasses 75% of remaining Magic Defence. In MP Reduction mode, spells supported by MP Turbo cost their normal MP and keep the Turbo damage boost while Aerith equips Princess Guard.
 
-**Version note:** The release and IRO filename use **1.0.13**; the unchanged embedded 7th Heaven manifest contains **1.13**.
+The offline test suite and 7th Heaven archive-loader check passed. Live gameplay verification is pending.
 
-**Credits:** Complex Messiah and Dangerous Dom.
-
+**Credits** · Complex Messiah and Dangerous Dom.
